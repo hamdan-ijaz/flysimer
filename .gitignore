@@ -36,6 +36,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local runtime logs / stray backups
+storage-logs/
+*.tar.gz
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
